@@ -485,7 +485,7 @@ Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed re
 
 ## Alternatives
 
-If you need stronger spam protection, consider using [Google ReCaptcha](https://m.dotdev.co/google-recaptcha-integration-with-laravel-ad0f30b52d7d) or [Akismet](https://github.com/nickurt/laravel-akismet). 
+If you need stronger spam protection, consider using [Google ReCaptcha](https://developers.google.com/recaptcha) or [Akismet](https://github.com/nickurt/laravel-akismet). 
 
 ## Contributing
 
